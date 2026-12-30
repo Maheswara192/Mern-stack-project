@@ -33,3 +33,11 @@ curl http://localhost:5000/api/health
 - **What Code0 helped with:** Scaffolded the Vite React client, Axios API hooks and response handling, dashboard metrics and filters, incident table and pagination, create/edit/delete modals, detail drawer, timeline form, valid transition controls, root-cause resolution prompt, responsive CSS, and top-level npm scripts.
 - **What I independently verified:** Ran `npm run build` successfully; started the API and Vite development servers; confirmed the React page returned HTTP 200 on port 5174, the metrics proxy returned HTTP 200 with the seeded metrics payload, and the paginated incident proxy returned HTTP 200 with seeded incidents and metadata.
 - **Final outcome:** Phase 3 is implemented and verified with a passing frontend build and working Vite API proxy. It was committed as `e6e4e38 feat(ui): build dashboard, filters, and incident detail drawer`.
+
+## Phase 4 — API Testing and Edge-Case Hardening
+
+- **Date:** 2026-12-30
+- **Exact prompt or activity summary:** "Proceed with Phase 4. Add the automated backend test suite, manual end-to-end verification checklist, bug fixes, and edge-case hardening."
+- **What Code0 helped with:** Added Vitest and Supertest dependencies, integration coverage for creation and validation, filtering and pagination, status transitions, root-cause enforcement, timeline updates, metrics, ObjectId errors, and deletion, plus a manual browser E2E checklist.
+- **What I independently verified:** Ran `npm test --workspace server` and observed 1 test file pass with 9 tests passing, then ran `npm run build` successfully; the manual browser checklist remains for required interaction verification.
+- **Final outcome:** Phase 4 automated API verification and frontend regression build pass, with the manual E2E checklist ready for completion and commit.
