@@ -1,0 +1,16 @@
+{
+  "name": "incidentpulse-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "seed": "node src/scripts/seed.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.20.2",
+    "zod": "^4.1.13"
+  }
+}
