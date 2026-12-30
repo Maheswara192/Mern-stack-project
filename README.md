@@ -55,7 +55,7 @@ incidentpulse/
 
 ```mermaid
 flowchart LR
-  A[React Page] -->|Axios| B[/api/incidents]
+  A[React Page] -->|Axios| B["/api/incidents"]
   B --> C[Express Route]
   C --> D[Zod Validator]
   D --> E[Controller]
