@@ -10,13 +10,13 @@ npm run build
 
 Open `http://localhost:5173` (or the alternate Vite port shown in the terminal).
 
-- [ ] Seeded incidents and reliability metrics load.
-- [ ] Search narrows the incident table.
+- [x] Seeded incidents and reliability metrics load.
+- [x] Search narrows the incident table.
 - [ ] Status, severity, and service filters narrow the list.
 - [ ] Pagination advances and returns correctly.
 - [ ] Create modal rejects title, description, or service that is too short.
 - [ ] Valid incident creation adds a row and refreshes metrics.
-- [ ] Opening incident detail shows status, timeline, and valid actions.
+- [x] Opening incident detail shows status, timeline, and valid actions.
 - [ ] A timeline update appears after it is submitted.
 - [ ] Editing title, description, service, or severity persists.
 - [ ] Resolving without `rootCause` shows a clear frontend/API error.
