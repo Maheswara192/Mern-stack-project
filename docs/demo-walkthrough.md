@@ -36,4 +36,4 @@
 
 > “Finally, here are the passing Vitest and Supertest API tests.”
 
-Recording URL: **[PASTE UNLISTED LOOM/YOUTUBE URL HERE AFTER RECORDING]**
+Recording URL: **Not recorded yet — upload this walkthrough as an unlisted Loom or YouTube link.**

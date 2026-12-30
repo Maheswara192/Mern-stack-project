@@ -1,6 +1,7 @@
 {
   "name": "incidentpulse",
   "private": true,
+  "type": "module",
   "workspaces": [
     "server",
     "client"
@@ -10,9 +11,11 @@
     "dev:server": "npm run dev --workspace server",
     "dev:client": "npm run dev --workspace client",
     "seed": "npm run seed --workspace server",
-    "build": "npm run build --workspace client"
+    "build": "npm run build --workspace client",
+    "screenshots": "npm test --workspace server > docs/test-output.txt 2>&1 && node scripts/capture-screenshots.js"
   },
   "devDependencies": {
-    "concurrently": "^9.2.1"
+    "concurrently": "^9.2.1",
+    "playwright": "^1.66.1"
   }
 }

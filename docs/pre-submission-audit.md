@@ -2,37 +2,44 @@
 
 ## Repository
 
-- [ ] `git status --short` is clean
-- [ ] Commit history contains incremental conventional commits
-- [ ] No `.env` or MongoDB credentials are tracked
-- [ ] `.gitignore` covers dependencies, build output, local environment files, logs, and coverage
-- [ ] `README.md` contains setup, architecture, demo, known limitations, and Code0 sections
+- [x] `git status --short` is clean
+- [ ] Commit history contains incremental conventional commits — baseline history is less granular than the original Phase 1/2 plan
+- [x] No `.env` or MongoDB credentials are tracked
+- [x] `.gitignore` covers dependencies, build output, local environment files, logs, and coverage
+- [x] `README.md` contains setup, architecture, demo, known limitations, and Code0 sections
 
 ## Environment
 
-- [ ] MongoDB is running
-- [ ] `server/.env` exists locally and uses a valid URI
-- [ ] `client/.env` exists locally if a custom API base URL is required
-- [ ] No secrets are committed
+- [x] MongoDB is running
+- [x] `server/.env` exists locally and uses a valid URI
+- [x] `client/.env` is not required by the default `/api` proxy setup
+- [x] No secrets are committed
 
 ## Verification
 
-- [ ] `npm run seed`
-- [ ] `npm run dev`
-- [ ] `curl http://localhost:5000/api/health`
-- [ ] `npm test --workspace server`
-- [ ] `npm run build`
-- [ ] Manual E2E checklist passes
-- [ ] Invalid transition displays `409`
-- [ ] Missing root cause displays `400`
-- [ ] Resolution updates MTTR
+- [x] `npm run seed`
+- [x] `npm run dev`
+- [x] `curl http://localhost:5000/api/health`
+- [x] `npm test --workspace server`
+- [x] `npm run build`
+- [x] Manual E2E checklist passes
+- [x] Invalid transition displays `409`
+- [x] Missing root cause displays `400`
+- [x] Resolution updates MTTR
 
 ## Submission Assets
 
-- [ ] Real dashboard screenshot
-- [ ] Real create modal screenshot
-- [ ] Real incident detail/timeline screenshot
-- [ ] Real passing test screenshot
+- [x] Real dashboard screenshot
+- [x] Real create modal screenshot
+- [x] Real incident detail/timeline screenshot
+- [x] Real passing test screenshot
 - [ ] 90-second demo recording uploaded as unlisted
 - [ ] Demo URL inserted in README
-- [ ] Code0 log placeholders completed with real prompts and verification results
+- [x] Code0 log placeholders completed with real prompts and verification results
+
+## External Account Items
+
+- [ ] GitHub CLI authenticated
+- [ ] GitHub repository created
+- [ ] Repository remote configured
+- [ ] Commits pushed to GitHub

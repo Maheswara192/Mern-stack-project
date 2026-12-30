@@ -157,15 +157,15 @@ Manual browser verification is documented in [docs/manual-e2e-checklist.md](docs
 
 Add real screenshots here after recording them:
 
-> [Dashboard screenshot placeholder]
+![IncidentPulse dashboard](docs/screenshots/dashboard.png)
 
-> [Create incident modal screenshot placeholder]
+![Create incident modal](docs/screenshots/create-modal.png)
 
-> [Incident detail/timeline screenshot placeholder]
+![Incident detail and timeline](docs/screenshots/incident-detail.png)
 
-> [Passing test output screenshot placeholder]
+![Passing backend test output](docs/screenshots/passing-tests.png)
 
-Demo recording URL: **[PASTE UNLISTED LOOM/YOUTUBE URL HERE AFTER RECORDING]**
+Demo recording URL: **Not recorded yet — upload the 90-second walkthrough as an unlisted Loom or YouTube link.**
 
 See [docs/demo-walkthrough.md](docs/demo-walkthrough.md) for the 90-second shot list and script.
 
