@@ -20,11 +20,11 @@ curl http://localhost:5000/api/health
 
 ## Phase 2 — Backend State Machine and Aggregation Pipeline
 
-- Date: +2026-12-30
+- **Date:** 2026-12-30
 - **Exact prompt or activity summary:** "Proceed with Phase 2. Implement Zod validators, the incident state machine and MTTR service, MongoDB metrics aggregation, Express routes/controllers, and centralized error handling".
 - **What Code0 helped with:** Implemented the Phase 2 layered API structure, status-transition rules, resolution timestamp/MTTR calculation, MongoDB `$facet` metrics aggregation, Zod validation, and centralized HTTP error responses.
 - **What I independently verified:** Started MongoDB and the API, confirmed metrics and filtering, verified invalid ObjectIds return `400`, unknown incidents return `404`, resolving without `rootCause` returns `400`, and resolved-to-mitigated transitions return `409`. Also verified timeline creation, successful resolution, deletion, and idempotent seeding.
-- **Final outcome:** 
+- **Final outcome:** Phase 2 was implemented and manually verified through the API. It was committed as `feat(api): add incident state machine, validation, and metrics aggregation`.
 
 ## Phase 3 — React UI and API Integration
 
@@ -39,5 +39,5 @@ curl http://localhost:5000/api/health
 - **Date:** 2026-12-30
 - **Exact prompt or activity summary:** "Proceed with Phase 4. Add the automated backend test suite, manual end-to-end verification checklist, bug fixes, and edge-case hardening."
 - **What Code0 helped with:** Added Vitest and Supertest dependencies, integration coverage for creation and validation, filtering and pagination, status transitions, root-cause enforcement, timeline updates, metrics, ObjectId errors, and deletion, plus a manual browser E2E checklist.
-- **What I independently verified:** Ran `npm test --workspace server` and observed 1 test file pass with 9 tests passing, then ran `npm run build` successfully; the manual browser checklist remains for required interaction verification.
+- **What I independently verified:** Ran `npm test --workspace server` and observed 1 test file pass with 9 tests passing, ran `npm run build` successfully, completed the live API workflow, and completed browser verification for filters, pagination, timeline, edit, resolve/reopen, delete, and network retry states.
 - **Final outcome:** Phase 4 automated API verification and frontend regression build pass. The implementation and checklist were committed as `5e506ca test(api): add integration tests for state transitions and edge cases`.
