@@ -165,7 +165,9 @@ Add real screenshots here after recording them:
 
 ![Passing backend test output](docs/screenshots/passing-tests.png)
 
-Demo recording URL: **Not recorded yet — upload the 90-second walkthrough as an unlisted Loom or YouTube link.**
+Local demo recording: [IncidentPulse 90-second walkthrough](docs/incidentpulse-demo.webm) — 91.6 seconds, 1280×720, on-screen captions (no voice track).
+
+For external submission, upload this WebM to Loom or YouTube as unlisted, then add the hosted URL here.
 
 See [docs/demo-walkthrough.md](docs/demo-walkthrough.md) for the 90-second shot list and script.
 

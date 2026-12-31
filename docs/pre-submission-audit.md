@@ -33,6 +33,7 @@
 - [x] Real create modal screenshot
 - [x] Real incident detail/timeline screenshot
 - [x] Real passing test screenshot
+- [x] 90-second demo recording created locally
 - [ ] 90-second demo recording uploaded as unlisted
 - [ ] Demo URL inserted in README
 - [x] Code0 log placeholders completed with real prompts and verification results

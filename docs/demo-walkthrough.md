@@ -36,4 +36,6 @@
 
 > “Finally, here are the passing Vitest and Supertest API tests.”
 
-Recording URL: **Not recorded yet — upload this walkthrough as an unlisted Loom or YouTube link.**
+Local recording: [IncidentPulse 90-second walkthrough](incidentpulse-demo.webm) — 91.6 seconds at 1280×720, with on-screen captions and no voice track.
+
+Upload it to Loom or YouTube as unlisted before external submission and paste the hosted URL here.
