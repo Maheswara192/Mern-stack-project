@@ -12,7 +12,8 @@
     "dev:client": "npm run dev --workspace client",
     "seed": "npm run seed --workspace server",
     "build": "npm run build --workspace client",
-    "screenshots": "npm test --workspace server > docs/test-output.txt 2>&1 && node scripts/capture-screenshots.js"
+    "screenshots": "npm test --workspace server > docs/test-output.txt 2>&1 && node scripts/capture-screenshots.js",
+    "demo:record": "node scripts/record-demo.js"
   },
   "devDependencies": {
     "concurrently": "^9.2.1",

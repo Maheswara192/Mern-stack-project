@@ -149,4 +149,8 @@ if (!latestVideo) {
 
 const target = "docs/incidentpulse-demo.webm";
 fs.copyFileSync(`${videoDirectory}/${latestVideo.name}`, target);
+for (const name of videos) {
+  fs.unlinkSync(`${videoDirectory}/${name}`);
+}
+fs.rmdirSync(videoDirectory);
 console.log(`Demo video saved to ${target}`);
